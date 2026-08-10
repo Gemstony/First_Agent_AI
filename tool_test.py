@@ -75,3 +75,10 @@ tools = [
     }
 ]
 
+def send_email(email, title, body):
+    try:
+        print("Email sent successfully")
+        return "success"
+
+    except Exception as e:
+        return f'Error: {str(e)}'
